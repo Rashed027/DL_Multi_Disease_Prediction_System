@@ -1,0 +1,9 @@
+,mean_attention
+Glucose,0.2576776
+Age,0.1664755
+Pregnancies,0.15973419
+SkinThickness,0.123460345
+DiabetesPedigreeFunction,0.118672766
+BMI,0.09836348
+BloodPressure,0.042421605
+Insulin,0.033194527

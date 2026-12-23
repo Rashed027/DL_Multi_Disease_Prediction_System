@@ -1,0 +1,22 @@
+{
+  "disease": "Breast Cancer",
+  "model_family": "deep learning (PyTorch)",
+  "best_model": "NODE",
+  "selection_metric": "Accuracy",
+  "threshold": 0.5,
+  "classes": [
+    "Benign",
+    "Malignant"
+  ],
+  "n_features": 30,
+  "n_parameters": 180224,
+  "best_epoch": 68,
+  "test_metrics": {
+    "Accuracy": 0.9912280701754386,
+    "Precision": 1.0,
+    "Recall": 0.9761904761904762,
+    "F1 Score": 0.9879518072289156,
+    "ROC-AUC": 0.9970238095238095,
+    "MCC": 0.9812328999345131
+  }
+}

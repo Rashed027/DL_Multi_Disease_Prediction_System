@@ -1,0 +1,22 @@
+{
+  "disease": "Diabetes",
+  "model_family": "deep learning (PyTorch)",
+  "best_model": "NODE",
+  "selection_metric": "Accuracy",
+  "threshold": 0.5,
+  "classes": [
+    "No Diabetes",
+    "Diabetes"
+  ],
+  "n_features": 8,
+  "n_parameters": 163328,
+  "best_epoch": 31,
+  "test_metrics": {
+    "Accuracy": 0.7467532467532467,
+    "Precision": 0.631578947368421,
+    "Recall": 0.6666666666666666,
+    "F1 Score": 0.6486486486486487,
+    "ROC-AUC": 0.822962962962963,
+    "MCC": 0.45130786010254886
+  }
+}

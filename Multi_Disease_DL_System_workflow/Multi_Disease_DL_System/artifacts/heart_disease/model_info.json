@@ -1,0 +1,22 @@
+{
+  "disease": "Heart Disease",
+  "model_family": "deep learning (PyTorch)",
+  "best_model": "NODE",
+  "selection_metric": "Accuracy",
+  "threshold": 0.5,
+  "classes": [
+    "No Disease",
+    "Disease"
+  ],
+  "n_features": 13,
+  "n_parameters": 167168,
+  "best_epoch": 53,
+  "test_metrics": {
+    "Accuracy": 0.819672131147541,
+    "Precision": 0.775,
+    "Recall": 0.9393939393939394,
+    "F1 Score": 0.8493150684931506,
+    "ROC-AUC": 0.9101731601731602,
+    "MCC": 0.6481275457848015
+  }
+}

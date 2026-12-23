@@ -1,0 +1,22 @@
+{
+  "disease": "Chronic Kidney Disease",
+  "model_family": "deep learning (PyTorch)",
+  "best_model": "FT-Transformer",
+  "selection_metric": "Accuracy",
+  "threshold": 0.5,
+  "classes": [
+    "Not CKD",
+    "CKD"
+  ],
+  "n_features": 13,
+  "n_parameters": 68930,
+  "best_epoch": 5,
+  "test_metrics": {
+    "Accuracy": 0.9875,
+    "Precision": 0.9803921568627451,
+    "Recall": 1.0,
+    "F1 Score": 0.9900990099009901,
+    "ROC-AUC": 1.0,
+    "MCC": 0.973505222533836
+  }
+}

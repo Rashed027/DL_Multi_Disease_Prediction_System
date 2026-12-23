@@ -1,0 +1,22 @@
+{
+  "disease": "Lung Cancer",
+  "model_family": "deep learning (PyTorch)",
+  "best_model": "FT-Transformer",
+  "selection_metric": "Accuracy",
+  "threshold": 0.5,
+  "classes": [
+    "No Lung Cancer",
+    "Lung Cancer"
+  ],
+  "n_features": 15,
+  "n_parameters": 69186,
+  "best_epoch": 62,
+  "test_metrics": {
+    "Accuracy": 0.9193548387096774,
+    "Precision": 0.9622641509433962,
+    "Recall": 0.9444444444444444,
+    "F1 Score": 0.9532710280373832,
+    "ROC-AUC": 0.9560185185185186,
+    "MCC": 0.6608763214317868
+  }
+}

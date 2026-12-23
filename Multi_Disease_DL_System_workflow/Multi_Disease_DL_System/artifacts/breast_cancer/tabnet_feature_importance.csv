@@ -1,0 +1,16 @@
+,mean_attention
+perimeter_worst,0.13915852
+area_worst,0.13052139
+perimeter_mean,0.10158172
+area_se,0.05719806
+perimeter_se,0.056267377
+smoothness_mean,0.048889097
+concave points_worst,0.048535082
+concave points_se,0.0469236
+radius_se,0.04286282
+concavity_worst,0.04264691
+concave points_mean,0.041431185
+symmetry_worst,0.034913268
+compactness_worst,0.031841926
+compactness_mean,0.029888818
+concavity_mean,0.02253219

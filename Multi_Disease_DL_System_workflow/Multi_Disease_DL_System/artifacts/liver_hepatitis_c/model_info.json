@@ -1,0 +1,24 @@
+{
+  "disease": "Liver Disease (Hepatitis C)",
+  "model_family": "deep learning (PyTorch)",
+  "best_model": "1D-CNN",
+  "selection_metric": "Accuracy",
+  "threshold": 0.5,
+  "classes": [
+    "Cirrhosis",
+    "Fibrosis",
+    "Healthy",
+    "Hepatitis"
+  ],
+  "n_features": 12,
+  "n_parameters": 31428,
+  "best_epoch": 4,
+  "test_metrics": {
+    "Accuracy": 0.956989247311828,
+    "Precision": 0.9527514231499051,
+    "Recall": 0.956989247311828,
+    "F1 Score": 0.9513650119116606,
+    "ROC-AUC": 0.9806115011907695,
+    "MCC": 0.7861530087814125
+  }
+}

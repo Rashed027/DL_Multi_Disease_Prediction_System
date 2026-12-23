@@ -1,0 +1,16 @@
+,mean_attention
+age,0.37995714
+bmi,0.1317306
+heart_disease,0.08716958
+avg_glucose_level,0.051807087
+smoking_status_formerly smoked,0.04610807
+gender,0.044942215
+work_type_Never_worked,0.044529386
+hypertension,0.031336673
+work_type_Govt_job,0.030946165
+Residence_type_Urban,0.02637758
+Residence_type_Rural,0.025349589
+work_type_Self-employed,0.024615949
+ever_married_Yes,0.017428366
+work_type_Private,0.013444048
+ever_married_No,0.0129325595

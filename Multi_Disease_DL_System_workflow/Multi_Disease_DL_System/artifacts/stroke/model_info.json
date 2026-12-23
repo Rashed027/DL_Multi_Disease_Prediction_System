@@ -1,0 +1,22 @@
+{
+  "disease": "Stroke",
+  "model_family": "deep learning (PyTorch)",
+  "best_model": "FT-Transformer",
+  "selection_metric": "Accuracy",
+  "threshold": 0.6253584623336792,
+  "classes": [
+    "No Stroke",
+    "Stroke"
+  ],
+  "n_features": 19,
+  "n_parameters": 69698,
+  "best_epoch": 9,
+  "test_metrics": {
+    "Accuracy": 0.8816046966731899,
+    "Precision": 0.13402061855670103,
+    "Recall": 0.26,
+    "F1 Score": 0.17687074829931973,
+    "ROC-AUC": 0.7879218106995884,
+    "MCC": 0.12775023359681076
+  }
+}
